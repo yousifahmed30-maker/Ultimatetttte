@@ -1,0 +1,6 @@
+{
+  "name": "فريق العرب",
+  "description": "ابني فريق احلامك واربح المكافأة",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

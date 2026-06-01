@@ -1,0 +1,236 @@
+{
+  "users": {
+    "يوسف": {
+      "username": "يوسف",
+      "password": "492004",
+      "team": [
+        "e1",
+        "s1",
+        "m2",
+        "a1",
+        "t1"
+      ],
+      "totalPoints": 12,
+      "favoriteTeamId": "egypt"
+    }
+  },
+  "teams": [
+    {
+      "id": "egypt",
+      "name": "مصر",
+      "flag": "https://flagcdn.com/w80/eg.png"
+    },
+    {
+      "id": "saudi",
+      "name": "السعودية",
+      "flag": "https://flagcdn.com/w80/sa.png"
+    },
+    {
+      "id": "morocco",
+      "name": "المغرب",
+      "flag": "https://flagcdn.com/w80/ma.png"
+    },
+    {
+      "id": "algeria",
+      "name": "الجزائر",
+      "flag": "https://flagcdn.com/w80/dz.png"
+    },
+    {
+      "id": "tunisia",
+      "name": "تونس",
+      "flag": "https://flagcdn.com/w80/tn.png"
+    },
+    {
+      "id": "iraq",
+      "name": "العراق",
+      "flag": "https://flagcdn.com/w80/iq.png"
+    }
+  ],
+  "players": [
+    {
+      "id": "e1",
+      "name": "محمد صلاح",
+      "teamId": "egypt",
+      "position": "FWD",
+      "totalPoints": 9,
+      "currentRoundPoints": 0,
+      "image": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=120"
+    },
+    {
+      "id": "e2",
+      "name": "عمر مرموش",
+      "teamId": "egypt",
+      "position": "FWD",
+      "totalPoints": 8,
+      "currentRoundPoints": 0,
+      "image": ""
+    },
+    {
+      "id": "e3",
+      "name": "تريزيجيه",
+      "teamId": "egypt",
+      "position": "MID",
+      "totalPoints": 5,
+      "currentRoundPoints": 0,
+      "image": ""
+    },
+    {
+      "id": "e4",
+      "name": "محمد الشناوي",
+      "teamId": "egypt",
+      "position": "GK",
+      "totalPoints": 6,
+      "currentRoundPoints": 0,
+      "image": ""
+    },
+    {
+      "id": "s1",
+      "name": "سالم الدوسري",
+      "teamId": "saudi",
+      "position": "MID",
+      "totalPoints": 10,
+      "currentRoundPoints": 0,
+      "image": "https://images.unsplash.com/photo-1543351611-58f69d7c1781?w=120"
+    },
+    {
+      "id": "s2",
+      "name": "فراس البريكان",
+      "teamId": "saudi",
+      "position": "FWD",
+      "totalPoints": 4,
+      "currentRoundPoints": 0,
+      "image": ""
+    },
+    {
+      "id": "s3",
+      "name": "سعود عبد الحميد",
+      "teamId": "saudi",
+      "position": "DEF",
+      "totalPoints": 7,
+      "currentRoundPoints": 0,
+      "image": ""
+    },
+    {
+      "id": "s4",
+      "name": "محمد العويس",
+      "teamId": "saudi",
+      "position": "GK",
+      "totalPoints": 5,
+      "currentRoundPoints": 0,
+      "image": ""
+    },
+    {
+      "id": "m1",
+      "name": "ياسين بونو",
+      "teamId": "morocco",
+      "position": "GK",
+      "totalPoints": 11,
+      "currentRoundPoints": 0,
+      "image": "https://images.unsplash.com/photo-1518063319789-7217e6706b04?w=120"
+    },
+    {
+      "id": "m2",
+      "name": "أشرف حكيمي",
+      "teamId": "morocco",
+      "position": "DEF",
+      "totalPoints": 9,
+      "currentRoundPoints": 0,
+      "image": ""
+    },
+    {
+      "id": "m3",
+      "name": "حكيم زياش",
+      "teamId": "morocco",
+      "position": "MID",
+      "totalPoints": 6,
+      "currentRoundPoints": 0,
+      "image": ""
+    },
+    {
+      "id": "m4",
+      "name": "سفيان رحيمي",
+      "teamId": "morocco",
+      "position": "FWD",
+      "totalPoints": 10,
+      "currentRoundPoints": 0,
+      "image": ""
+    },
+    {
+      "id": "a1",
+      "name": "رياض محرز",
+      "teamId": "algeria",
+      "position": "MID",
+      "totalPoints": 8,
+      "currentRoundPoints": 0,
+      "image": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=120"
+    },
+    {
+      "id": "a2",
+      "name": "بغداد بونجاح",
+      "teamId": "algeria",
+      "position": "FWD",
+      "totalPoints": 5,
+      "currentRoundPoints": 0,
+      "image": ""
+    },
+    {
+      "id": "a3",
+      "name": "رامي بن سبعيني",
+      "teamId": "algeria",
+      "position": "DEF",
+      "totalPoints": 6,
+      "currentRoundPoints": 0,
+      "image": ""
+    },
+    {
+      "id": "t1",
+      "name": "يوسف المساكني",
+      "teamId": "tunisia",
+      "position": "MID",
+      "totalPoints": 4,
+      "currentRoundPoints": 0,
+      "image": ""
+    },
+    {
+      "id": "t2",
+      "name": "علي معلول",
+      "teamId": "tunisia",
+      "position": "DEF",
+      "totalPoints": 8,
+      "currentRoundPoints": 0,
+      "image": ""
+    },
+    {
+      "id": "t3",
+      "name": "إلياس السخيري",
+      "teamId": "tunisia",
+      "position": "MID",
+      "totalPoints": 6,
+      "currentRoundPoints": 0,
+      "image": ""
+    },
+    {
+      "id": "i1",
+      "name": "أيمن حسين",
+      "teamId": "iraq",
+      "position": "FWD",
+      "totalPoints": 9,
+      "currentRoundPoints": 0,
+      "image": ""
+    },
+    {
+      "id": "i2",
+      "name": "علي جاسم",
+      "teamId": "iraq",
+      "position": "MID",
+      "totalPoints": 7,
+      "currentRoundPoints": 0,
+      "image": ""
+    }
+  ],
+  "currentRound": "الجولة الثانية",
+  "roundHistory": [
+    "الجولة الأولى"
+  ],
+  "allowUserEdits": true
+}
